@@ -91,7 +91,9 @@ These requirements specify the quality characteristics of the system. While they
 
     Security:  
   - User passwords shall be stored using strong hashing algorithm .    
-  - The system shall be protected from common vulnerabilities such as SQL Injection, Cross-site Scripting (XSS), and Cross-site Request Forgery (CSRF).  
+  - Admin actions such as product edits, deletions, or refunds shall require verification or double-confirmation to prevent accidental changes.  
+  - Login attempts shall be rate-limited and monitored for brute-force attack prevention.  
+  - Logout and session timeout shall be enforced after a defined inactivity period.  
   - Session management must include timeout and re-authentication policies.
 
 
