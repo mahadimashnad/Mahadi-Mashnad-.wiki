@@ -90,13 +90,10 @@ These requirements specify the quality characteristics of the system. While they
   The architecture must allow horizontal and vertical scaling to accommodate growth in user base and product data.
 
     Security:  
-  - User passwords shall be stored using strong hashing algorithms (e.g., bcrypt).  
-  - All data exchanges must be encrypted via HTTPS (SSL/TLS).  
+  - User passwords shall be stored using strong hashing algorithm .    
   - The system shall be protected from common vulnerabilities such as SQL Injection, Cross-site Scripting (XSS), and Cross-site Request Forgery (CSRF).  
   - Session management must include timeout and re-authentication policies.
 
-  Availability:  
-  The system shall provide 99.5% uptime monthly and must include backup and recovery mechanisms.
 
   Maintainability: 
   The codebase should follow clean architecture principles with modular design, allowing easy updates and debugging.
@@ -104,7 +101,6 @@ These requirements specify the quality characteristics of the system. While they
    Usability:
   - The interface shall be user-friendly and intuitive.  
   - Responsive design must ensure smooth use on mobile, tablet, and desktop devices.  
-  - The system shall be accessible to users with disabilities (WCAG 2.1 compliance).
 
   Localization:
   The system shall support at least English and if possible(Bengali) language options for a wider reach.
